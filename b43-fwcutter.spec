@@ -8,6 +8,7 @@ URL:		https://linuxwireless.org/en/users/Drivers/b43
 Source0:	http://bues.ch/b43/fwcutter/%{name}-%{version}.tar.bz2
 Patch0:		%{name}-015-install.patch
 
+BuildRequires:	make
 %description
 Fwcutter allows you to extract the firmware required for Broadcom 43xx chips
 out of the .o files available with the card or on the Internet.
